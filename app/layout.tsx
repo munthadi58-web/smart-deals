@@ -10,7 +10,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="ar" dir="rtl">
       <body>{children}<img id="mtg-signature" src="https://muntasiron.com/assets/mtg-logo.jpg" alt="MUNTASIRON GROUP" aria-hidden="true" />
-      <style>{`#mtg-signature{position:fixed;right:18px;bottom:18px;width:72px;height:72px;max-width:16vw;max-height:16vw;object-fit:contain;opacity:.38;z-index:9999;pointer-events:none;mix-blend-mode:screen;clip-path:inset(8% round 14%);filter:drop-shadow(0 2px 8px rgba(199,166,106,.18))}@media(max-width:640px){#mtg-signature{right:10px;bottom:12px;width:52px;height:52px;opacity:.34}}@media print{#mtg-signature{display:none}}`}</style></body>
+      <style>{`#mtg-signature{position:fixed!important;right:18px!important;bottom:18px!important;left:auto!important;top:auto!important;width:72px!important;height:72px!important;max-width:16vw!important;max-height:16vw!important;object-fit:contain!important;opacity:.38!important;z-index:9999!important;pointer-events:none!important;mix-blend-mode:screen!important;clip-path:inset(8% round 14%)!important;filter:drop-shadow(0 2px 8px rgba(199,166,106,.18))!important;animation:none!important;transition:none!important;transform:none!important}@media(max-width:640px){#mtg-signature{right:10px!important;bottom:12px!important;left:auto!important;top:auto!important;width:52px!important;height:52px!important;opacity:.34!important;animation:none!important;transition:none!important;transform:none!important}}@media print{#mtg-signature{display:none}}`}</style></body>
     </html>
   );
 }
