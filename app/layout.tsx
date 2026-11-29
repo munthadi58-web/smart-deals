@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ar" dir="rtl">
-      <body>{children}</body>
+      <body>{children}<img id="mtg-group-fixed-mark-img" src="https://muntasiron.com/assets/mtg-footer.png" alt="MUNTASIRON GROUP" aria-hidden="true" draggable={false} /></body>
     </html>
   );
 }

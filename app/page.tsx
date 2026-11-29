@@ -180,7 +180,7 @@ export default function HomePage() {
 
       <section className="container couponBanner" id="coupons"><div className="couponSymbol"><Tag size={34}/></div><div><span className="kicker">قريباً في Smart Deals</span><h2>كود خصمك القادم في مكان واحد</h2><p>نجمع أكواد الخصم ونوضح شروطها وتاريخ صلاحيتها بعد التحقق منها.</p></div><span className="couponPill">COUPONS <b>%</b></span></section>
 
-      <footer><div className="container footerInner"><a className="brand footerBrand" href="#"><span className="brandMark"><Tag size={20}/></span><span>Smart<span>Deals</span><small>FIND MORE. PAY LESS.</small></span></a><p>منصة لاكتشاف العروض والتوفير بذكاء.</p><span>© 2026 Smart Deals. جميع الحقوق محفوظة.</span><img className="mtg-footer-logo" src="/mtg-footer.png" alt="MUNTASIRON GROUP" /></div></footer>
+      <footer><div className="container footerInner"><a className="brand footerBrand" href="#"><span className="brandMark"><Tag size={20}/></span><span>Smart<span>Deals</span><small>FIND MORE. PAY LESS.</small></span></a><p>منصة لاكتشاف العروض والتوفير بذكاء.</p><span>© 2026 Smart Deals. جميع الحقوق محفوظة.</span></div></footer>
     </main>
   );
 }
